@@ -5,7 +5,7 @@ import numpy as np
 data = pd.read_csv("calon_tni.csv")
 
 print("=== Data Calon TNI ===")
-print(data.head())
+print(data,"\n")
 
 # Melihat informasi struktur dataset
 print("\n=== Info Dataset ===")
